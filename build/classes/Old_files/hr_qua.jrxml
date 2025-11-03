@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.5.final using JasperReports Library version 6.20.5-3efcf2e67f959db3888d79f73dde2dbd7acb4f8e  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Blank_A4_6" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="4782b911-ecab-45c8-b10b-ba0b4955aba3">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<parameter name="customerName" class="java.lang.String"/>
+	<parameter name="nic" class="java.lang.String"/>
+	<parameter name="phone" class="java.lang.String"/>
+	<parameter name="email" class="java.lang.String"/>
+	<parameter name="QuoNo" class="java.lang.String"/>
+	<parameter name="generatedDate" class="java.lang.String"/>
+	<parameter name="subTotal" class="java.lang.String"/>
+	<parameter name="rent_period" class="java.lang.String"/>
+	<parameter name="duration_days" class="java.lang.String"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="type" class="java.lang.String"/>
+	<field name="title" class="java.lang.String"/>
+	<field name="unitPrice" class="java.lang.Double"/>
+	<field name="lineTotal" class="java.lang.Double"/>
+	<field name="qty" class="java.lang.Double"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="95" splitType="Stretch">
+			<image>
+				<reportElement x="0" y="2" width="555" height="87" uuid="c3b72fd8-1d80-45dd-ba3a-3b6a7354a4a5"/>
+				<imageExpression><![CDATA["src/Reports/hr_quo_top.jpg"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="252" splitType="Stretch">
+			<staticText>
+				<reportElement x="5" y="50" width="72" height="20" uuid="8f8641aa-f034-4688-b9fb-9a0013ce7e0a"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Name    :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="70" width="72" height="20" uuid="cddb7014-6ead-4699-965a-582fec2576a4"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[NIC        :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="90" width="72" height="20" uuid="4e57ffb5-4dcb-4555-b7bb-ee6df0f2f12f"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Phone   :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="110" width="72" height="20" uuid="8ded9760-fbe1-49ad-a660-5f91b9b3fa68"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Email    :]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="77" y="50" width="180" height="20" uuid="88fb0e14-3b4c-4d11-bc1f-d45236ea8349"/>
+				<textElement verticalAlignment="Middle">
+					<font size="12" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{customerName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="77" y="70" width="180" height="20" uuid="a8c1676b-aa68-4116-87f1-884d7df4ee6b"/>
+				<textElement verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{nic}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="77" y="90" width="180" height="20" uuid="9c36bad6-8645-4b1e-8ccc-3be5e57f9975"/>
+				<textElement verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{phone}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="77" y="110" width="180" height="20" uuid="8a576b60-6136-4c61-b5e8-cf9bb2ccb411"/>
+				<textElement verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{email}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="350" y="51" width="79" height="20" uuid="3076d300-e142-4559-aa53-7a512ba92e79"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Quotation NO: ]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="310" y="71" width="239" height="20" uuid="ad8d5c55-3689-4822-b32d-3ce74fa9c545"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{QuoNo}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="350" y="31" width="79" height="20" uuid="c73ba0b3-fc50-4211-843c-c770a3a26a32"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[DATE: ]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="429" y="31" width="119" height="20" uuid="00c9dd0b-5307-402f-90d9-4c6e087c4fc8"/>
+				<textElement textAlignment="Right" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{generatedDate}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="-4" width="555" height="30" uuid="da8e9d45-ea50-4cfd-bd2b-2299800efb5a"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[HotelRO QUOTATION]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="140" width="102" height="20" uuid="ca3dabbc-24ef-4b8b-ae60-b21dcc972198"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[RENT PERIOD
+]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="164" width="82" height="20" uuid="f63a5bb4-eaab-408f-8786-befb8de78841"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Rent Period :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="5" y="184" width="82" height="20" uuid="5a74e5a5-cb8d-4aec-896e-d157a559d4c8"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Duration       :]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="220" width="555" height="30" uuid="6734dd3b-cdbc-4fa6-a815-8d6bae9ba502"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ITEMS ]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="87" y="164" width="293" height="20" uuid="c9ca743f-7e3e-4d9c-ab45-af9a5910c90a"/>
+				<textElement verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{rent_period}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="87" y="184" width="170" height="20" uuid="e76baed7-ba0a-4265-b1dc-913e9f83dda1"/>
+				<textElement verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{duration_days}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="5" y="30" width="251" height="20" uuid="5a5ae3d6-5b4b-4c76-a8d3-b0a0f7018743"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Customer Details]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="47" splitType="Stretch">
+			<staticText>
+				<reportElement x="4" y="15" width="99" height="24" uuid="934d5724-22ae-4470-9e66-f4da8416e71a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3d2559fa-b2b8-4cc5-8d23-1813a57e4425"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TYPE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="109" y="15" width="136" height="24" uuid="07613cfc-c255-4c3f-afe7-46495fca7de3">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="1dc90ef4-68d7-4d90-a7ed-87b2e0bd2de9"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[TITLE]]></text>
+			</staticText>
+			<line>
+				<reportElement x="-1" y="8" width="556" height="1" uuid="a5902875-61c4-46dc-a1cd-ec6e5a95cc16"/>
+				<graphicElement>
+					<pen lineWidth="2.0" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement x="-1" y="41" width="556" height="1" uuid="c4b41050-748c-4d8e-a5bb-74a8da6a28ab"/>
+				<graphicElement>
+					<pen lineWidth="2.0" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<staticText>
+				<reportElement x="248" y="15" width="124" height="24" uuid="8c75a60d-1e84-4299-ae10-f7d7f24bf64f">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2ea5803a-190d-40bf-abff-7d74c8ca1a5f"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[UNIT PRICE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="430" y="15" width="116" height="22" uuid="7d6c4757-a6ec-4291-adcf-583eeb6e8a3e">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="1d9c44ff-2727-4924-916d-b146c9773b53"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Total]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="380" y="15" width="35" height="22" uuid="aa103ae4-2bc6-4735-8b37-247de39c9a2f">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="5349be8c-acf0-461c-bcec-9623865a8a22"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[QTY]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="35" splitType="Stretch">
+			<textField>
+				<reportElement x="8" y="0" width="96" height="30" uuid="57c2fa79-067b-4c2b-b53c-b8b2103ea5e1">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3d2559fa-b2b8-4cc5-8d23-1813a57e4425"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{type}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="111" y="0" width="134" height="30" uuid="b3883b53-82f4-4a99-a28c-14b80731f369">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="1dc90ef4-68d7-4d90-a7ed-87b2e0bd2de9"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{title}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="-1" y="-38" width="1" height="73" uuid="edf284ff-1534-4672-b5b0-536b5016f538"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement x="107" y="-38" width="1" height="73" uuid="9d1bae22-b138-4329-86d2-e5b30f642006"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement x="245" y="-38" width="1" height="73" uuid="df5cd25e-4495-49e2-a0d8-7e2da7bdd4f4"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement x="425" y="-38" width="1" height="72" uuid="236690ee-cfae-426c-a7c0-7c0cbc2ab216"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement x="554" y="-38" width="1" height="73" uuid="de811443-bee0-497e-8624-3b8c9d0774cc"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+			<line>
+				<reportElement x="-1" y="34" width="556" height="1" uuid="8c0036e0-ae65-4bd3-9105-6d54caddafee"/>
+				<graphicElement>
+					<pen lineWidth="2.0" lineStyle="Solid"/>
+				</graphicElement>
+			</line>
+			<textField>
+				<reportElement x="248" y="0" width="122" height="30" uuid="f1361e2b-1867-4e8e-872b-e3f4b2c47e47">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2ea5803a-190d-40bf-abff-7d74c8ca1a5f"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{unitPrice}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="430" y="0" width="116" height="30" uuid="4ca360fe-b544-4736-80d0-c4749d80dd4a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="1d9c44ff-2727-4924-916d-b146c9773b53"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{lineTotal}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="372" y="-38" width="1" height="73" uuid="20c8bc2b-6b12-4bbb-b3e3-09150ccb2507"/>
+				<graphicElement>
+					<pen lineWidth="2.0"/>
+				</graphicElement>
+			</line>
+			<textField>
+				<reportElement x="375" y="0" width="49" height="30" uuid="2a04157b-d25c-4a3d-8f8f-21cf064bb94c">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="5349be8c-acf0-461c-bcec-9623865a8a22"/>
+				</reportElement>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{qty}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="57" splitType="Stretch">
+			<staticText>
+				<reportElement x="4" y="18" width="100" height="30" uuid="ec846fc0-d173-4ddd-90ff-a60fc9b17a09"/>
+				<textElement verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[SUBTOTAL :   ]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="104" y="18" width="100" height="30" uuid="6b98454f-e7e9-40b4-b024-fbfb2227a8ba"/>
+				<textElement verticalAlignment="Middle">
+					<font size="14"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{subTotal}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="121" splitType="Stretch">
+			<staticText>
+				<reportElement x="-20" y="54" width="594" height="66" uuid="d0c45e3d-a9db-49ca-979c-92a2a8a6074b"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Thank you for staying with HotelRo.
+For assistance, contact the front desk at ‪+94 252 265 878‬.
+]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="75" splitType="Stretch"/>
+	</summary>
+</jasperReport>
