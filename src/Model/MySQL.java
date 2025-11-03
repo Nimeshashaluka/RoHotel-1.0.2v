@@ -15,7 +15,7 @@ public class MySQL {
     static {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotelrodb", "root", "Nimesh%$#10");
+            connection = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotelrodb", "root", "****************");
             connection.setAutoCommit(true); // Explicit for clarity
         } catch (Exception e) {
             e.printStackTrace();
